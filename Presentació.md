@@ -1,13 +1,13 @@
-# Pràctica 1: Web scraping
+# Pràctica 2: Neteja i anàlisi de dades
 
 ## Descripció
 En el marc del Master Universitari de Ciències de Dades, de la Universitat Oberta de Catalunya, hi trobem l'assignatura Tipologia i Cicle de Vida de les Dades.
 
-El present respositori recull el resultat de les tasques corresponents a la Pràctica1: Web scraping.
+El present respositori recull el resultat de les tasques corresponents a la Pràctica2: Neteja i anàlisi de dades.
 
-En concret, l'objectiu de la pràctica és la d'obtenir un dataset després d'aplicar tècniques de webscraping a la web www.formulatv.com que recull informació d'audiències a Espanya. 
+En concret, l'objectiu de la pràctica és la de netejar un dataset i analitzar-lo. S'ha optat pel dataset de Titanic. 
 
-Aquest procediment s'ha generat utilitzant python com a llenguatge de programació.
+Aquest procediment s'ha generat utilitzant R com a llenguatge de programació.
 
 ## Membres del grup
 Aquesta pràctica compta amb les contribucions de:
@@ -15,17 +15,21 @@ Aquesta pràctica compta amb les contribucions de:
 - Meritxell Bosch (mboschga@uoc.edu)
 
 ## Descripció dels fitxers
-Els fitxers que s'han generat són de dos tipus:
-El codi font per a executar l'scraping de la web www.formulatv.com/audiencias
-- scraper-1Q-year2019.ipynb
-
-I el dataset resultant, en format .csv
-- export_1Q_year_2019.csv
+Els fitxers que s'han generat són: el csv de partida, el csv final i el fitxer amb el codi generat per a la neteja i anàlisi
 
 ## Recursos i Bibliografia
 
-Llibre manual: Richard Lawson. Web Scraping with Python. Packt Publishing Ltd, 2015
+Els següents recursos són d’utilitat per la realització de la pràctica:
+* Calvo M., Subirats L., Pérez D. (2019). Introducción a la limpieza y análisis de los datos.
+* Editorial UOC.
+* Megan Squire (2015). Clean Data . Packt Publishing Ltd.
+* Jiawei Han, Micheine Kamber, Jian Pei (2012). Data mining: concepts and techniques .
+* Morgan Kaufmann.
+* Jason W. Osborne (2010). Data Cleaning Basics: Best Practices in Dealing with Extreme
+* Scores. Newborn and Infant Nursing Reviews; 10 (1): pp. 1527-3369 .
+* Peter Dalgaard (2008). Introductory statistics with R . Springer Science & Business
+* Media.
+* Wes McKinney (2012). Python for Data Analysis . O’Reilley Media, Inc.
+* Tutorial de Github https://guides.github.com/activities/hello-world .
 
-https://github.com/datalifecicleuoc/web-scraping/blob/master/Ejercicio%207.pdf
-
-https://github.com/tteguayco/Web-scraping
+Així com els dos exercicis d'exemple proporcionats
