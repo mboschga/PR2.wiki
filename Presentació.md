@@ -15,7 +15,10 @@ Aquesta pràctica compta amb les contribucions de:
 - Meritxell Bosch (mboschga@uoc.edu)
 
 ## Descripció dels fitxers
-Els fitxers que s'han generat són: el csv de partida, el csv final i el fitxer amb el codi generat per a la neteja i anàlisi
+Els fitxers que s'han generat són: 
+* els fitxers csv de partida
+* el fitxer csv final
+* el fitxer amb el codi generat per a la neteja i anàlisi
 
 ## Recursos i Bibliografia
 
